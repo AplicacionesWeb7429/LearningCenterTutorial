@@ -1,0 +1,46 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "Javascript Standar"
+    },
+    {
+      "id": 2,
+      "name": "Vue"
+    },
+    {
+      "id": 3,
+      "name": "CSharp"
+    },
+    {
+      "id": 4,
+      "name": "ASP.NET"
+    }
+  ],
+  "tutorials": [
+    {
+      "id": 1,
+      "title": "Learn JavaScript",
+      "summary": "A comprehensive guide to JavaScript.",
+      "categoryId": 1
+    },
+    {
+      "id": 2,
+      "title": "Mastering Vue.js",
+      "summary": "A in-depth guide to Vue.js",
+      "categoryId": 2
+    },
+    {
+      "id": 3,
+      "title": "C# for beginners",
+      "summary": "Getting started with C#",
+      "categoryId": 3
+    },
+    {
+      "id": 4,
+      "title": "ASP.NET for Tutorials",
+      "summary": "Building ASP.NET applications",
+      "categoryId": 4
+    }
+  ]
+}
